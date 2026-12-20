@@ -1,4 +1,7 @@
-# Orbit Systems
+<p align="center">
+  <img src="https://raw.githubusercontent.com/OrbitSystemsHQ/OrbitSystemsHQ/main/assets/continuum.png" width="144" height="144" alt="Orbit Systems Continuum logo">
+</p>
+<h1 align="center">Orbit Systems</h1>
 
 We’re developing **Orbit/2** and **Orbit Workspace** together so the tools you use every day feel familiar from one application to the next.
 
